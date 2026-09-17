@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasin Shaik — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F6F5F1;
+    --text: #1C1B19;
+    --muted: #6B6862;
+    --accent: #3C5245;
+    --line: #DEDAD1;
+    --bg-card: #FFFFFF;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16171A;
+      --text: #EDEAE3;
+      --muted: #9B9790;
+      --accent: #8FAE9C;
+      --line: #33342F;
+      --bg-card: #1D1E21;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #16171A;
+    --text: #EDEAE3;
+    --muted: #9B9790;
+    --accent: #8FAE9C;
+    --line: #33342F;
+    --bg-card: #1D1E21;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  body {
+    font-family: 'Work Sans', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ---------- Header ---------- */
+
+  header {
+    padding: 96px 0 72px;
+  }
+
+  .role-line {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+
+  h1.name {
+    font-family: 'Fraunces', Georgia, serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: clamp(40px, 7vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin: 0 0 24px;
+    max-width: 11ch;
+  }
+
+  .intro {
+    font-size: 18px;
+    color: var(--text);
+    max-width: 46ch;
+    margin: 0 0 32px;
+  }
+
+  .intro em {
+    font-style: normal;
+    color: var(--accent);
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 15px;
+  }
+
+  .contact-row a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+    transition: border-color 0.15s ease;
+  }
+
+  .contact-row a:hover {
+    border-color: var(--accent);
+  }
+
+  /* ---------- Section headings ---------- */
+
+  section {
+    padding: 56px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  h2.section-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    font-size: 22px;
+    margin: 0 0 36px;
+  }
+
+  /* ---------- Work list ---------- */
+
+  .project {
+    display: grid;
+    grid-template-columns: 92px 1fr auto;
+    gap: 24px;
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .project:first-of-type {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .project-year {
+    font-size: 14px;
+    color: var(--muted);
+    padding-top: 3px;
+  }
+
+  .project-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    font-size: 21px;
+    margin: 0 0 8px;
+  }
+
+  .project-desc {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 48ch;
+    margin: 0;
+  }
+
+  .project-link {
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+    align-self: start;
+  }
+
+  .project-link:hover {
+    border-color: var(--accent);
+  }
+
+  /* ---------- About ---------- */
+
+  .about-text {
+    max-width: 56ch;
+    font-size: 16px;
+    color: var(--text);
+  }
+
+  .about-text p {
+    margin: 0 0 18px;
+  }
+
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* ---------- Footer ---------- */
+
+  footer {
+    padding: 56px 0 96px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  footer a {
+    text-decoration: none;
+    color: var(--muted);
+    border-bottom: 1px solid transparent;
+  }
+
+  footer a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  /* ---------- Responsive ---------- */
+
+  @media (max-width: 560px) {
+    header { padding: 64px 0 48px; }
+    .project {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .project-year { order: -1; }
+    .project-link { justify-self: start; }
+  }
+
+  /* ---------- Accessibility ---------- */
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="role-line">CSE (Data Science) undergraduate — ANITS, Andhra Pradesh</div>
+      <h1 class="name">Yasin Shaik</h1>
+      <p class="intro">B.Tech Computer Science <em>(Data Science)</em> undergraduate focused on Python, Data Structures &amp; Algorithms, and Machine Learning — building practical, data-driven projects on the way to a career in data science.</p>
+      <div class="contact-row">
+        <a href="mailto:yasinshaiksk23@gmail.com">yasinshaiksk23@gmail.com</a>
+        <a href="#work">Work</a>
+        <a href="https://github.com/yasinsk23" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/yasin-shaik-826383413/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <section id="work">
+      <h2 class="section-title">Selected work</h2>
+
+      <div class="project">
+        <div class="project-year">In progress</div>
+        <div>
+          <h3 class="project-title">WeatherSync</h3>
+          <p class="project-desc">Smart India Hackathon project — a national weather big-data analytics platform, drawing on IMD API and spatial services to turn large-scale weather data into usable insights.</p>
+        </div>
+        <a class="project-link" href="#" target="_blank" rel="noopener">View project</a>
+      </div>
+
+      <div class="project">
+        <div class="project-year">Completed</div>
+        <div>
+          <h3 class="project-title">Electric Pole Fault Detection System</h3>
+          <p class="project-desc">Arduino-based fault detection built with a ZMPT101B voltage sensor, relay, and SIM800L GSM module — triggers a local alarm and sends an SMS alert to the relevant power station.</p>
+        </div>
+        <a class="project-link" href="#" target="_blank" rel="noopener">View project</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-text">
+        <p>I'm a second-year CSE (Data Science) student building toward a career in data science and machine learning, one fundamental at a time: Python first, then data structures and algorithms, then the data science and ML stack. I'm currently working through an NPTEL course, <em>The Joy of Computing Using Python</em>, alongside my coursework.</p>
+        <p>I like projects with a real, tangible outcome — my fault-detection system runs on actual hardware and sends a real SMS when something goes wrong, which is part of why I keep gravitating toward IoT and applied data projects over purely theoretical ones. Outside of coursework, I follow PC hardware and gaming performance closely, and I'm always looking for hackathons and internships to build toward.</p>
+      </div>
+      <div class="skills">
+        <span>Python</span>
+        <span>Data Structures &amp; Algorithms</span>
+        <span>Machine Learning</span>
+        <span>Data Science</span>
+        <span>IoT / Arduino</span>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Yasin Shaik</div>
+      <a href="mailto:yasinshaiksk23@gmail.com">Say hello</a>
+    </footer>
+
+  </div>
+</body>
+</html>
